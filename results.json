@@ -1,0 +1,46 @@
+{
+  "cross_validation": {
+    "Always predict 'no disease'": {
+      "accuracy": 0.8481720906590899,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8546591595309778,
+      "precision": 0.684087024087024,
+      "recall": 0.08932038834951454,
+      "f1": 0.15493278654179207,
+      "roc_auc": 0.7311571924393789
+    },
+    "Logistic Regression, class-weighted": {
+      "accuracy": 0.6745452491734765,
+      "precision": 0.2742695112863222,
+      "recall": 0.6873786407766991,
+      "f1": 0.39177897470087886,
+      "roc_auc": 0.7311098916561136
+    }
+  },
+  "test": {
+    "accuracy": 0.6721698113207547,
+    "precision": 0.25412541254125415,
+    "recall": 0.5968992248062015,
+    "f1": 0.35648148148148145,
+    "roc_auc": 0.7004668413278563,
+    "share_flagged": 0.357311320754717,
+    "tp": 77,
+    "fp": 226,
+    "fn": 52,
+    "tn": 493
+  },
+  "top_features": {
+    "age": 0.5284,
+    "cigsPerDay": 0.2053,
+    "sysBP": 0.1965,
+    "male": 0.1904,
+    "totChol": 0.0866
+  },
+  "n_patients": 4240,
+  "positive_rate": 0.15188679245283018
+}
